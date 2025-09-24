@@ -1,0 +1,9 @@
+The three rules for a strong password are:
+
+1. The password string should be at least 12 characters
+
+2. The password string should be mix of upper and lower characters
+
+3. The password string should be contain special characters
+
+4. The password string should be contain digits
